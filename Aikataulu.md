@@ -5,7 +5,8 @@
         * Juttele tarvittaessa ohjaajan kanssa. Jos toteutat jonkin valmiista aiheista Javalla ja kaikki on selvää, voit siirtyä suoraan määrittelydokumentin kirjoittamiseen. Jos haluat toteuttaa työn täysin omasta aiheesta tai erikoisemmalla kielellä, kannattaa asiasta jutella ennen palautuksen tekemistä.
     * Dokumentaatio: Määrittelydokumentti valmis.
     * Viikkoraportti numero 1: Kirjoitettu ensimmäinen viikkoraportti (ks. [Palautukset](Palautukset))
-    * Versionhallinta: Alustettu versionhallinta (Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään! Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
+    * Projekti: Projekti luotu. Ohjeita tarvittaessa [täältä](Maven-tai-Gradle). Alustettu versionhallinta (Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään!
+    * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
     * Rekisteröidytty labtooliin: [http://tiralabtool.herokuapp.com/register](http://tiralabtool.herokuapp.com/register)
 
 # Viikko 2:
