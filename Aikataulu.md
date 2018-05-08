@@ -1,6 +1,6 @@
 # Viikko 1:
 
-* Palautus 1: lauantaina 11.5. klo 23.59
+* Palautus 1: perjantaina 11.5. klo 23.59
     * Aihe, käytettävä ohjelmointikieli ja työn laajuus päätetty.
         * Juttele tarvittaessa ohjaajan kanssa. Jos toteutat jonkin valmiista aiheista Javalla ja kaikki on selvää, voit siirtyä suoraan määrittelydokumentin kirjoittamiseen. Jos haluat toteuttaa työn täysin omasta aiheesta tai erikoisemmalla kielellä, kannattaa asiasta jutella ennen palautuksen tekemistä.
     * Dokumentaatio: Määrittelydokumentti valmis.
@@ -11,7 +11,7 @@
 
 # Viikko 2:
 
-* Palautus 2: lauantaina 18.5. klo 23.59
+* Palautus 2: perjantaina 18.5. klo 23.59
     * Dokumentaatio: Kirjoitettu koodi on selkeää ja kommentoitua (esim. Javalla tehdyssä työssä Javadoc-kommentit).
     * Viikkoraportti numero 2: ks. [Palautukset](Palautukset)
     * Ohjelma: Aloitettu ydinalueen toteutus käyttäen tarvittaessa esim. Javan valmiita tietorakenteita (ArrayList, HashMap yms.). Nämä korvataan myöhemmin omilla tietorakenteilla, mutta useissa tapauksissa ohjelman toteutus on helpompi aloittaa jostain muusta kuin tietorakenteista.
@@ -19,7 +19,7 @@
 
 # Viikko 3:
 
-* Palautus 3: lauantaina 25.5. klo 23.59
+* Palautus 3: perjantaina 25.5. klo 23.59
     * Dokumentaatio: Kirjoitettu koodi selkeää ja kommentoitua.
     * Viikkoraportti numero 3
     * Ohjelma: Ohjelman ydinalue edennyt, aloitettu mahdollisesti jo omien tietorakenteiden toteutus.
@@ -30,7 +30,7 @@
 * Ensimmäiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on sama kuin viikon 4 deadline.
 * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
 
-* Palautus 4: sunnuntaina 1.6 klo 12.00
+* Palautus 4: perjantaina 1.6 klo 12.00
     * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
     * Viikkoraportti numero 4
     * Ohjelma: Ohjelman ydintoiminta valmis. Omia tietorakenteita aloitettu.
@@ -40,7 +40,7 @@
 
 * Toiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on sama kuin DL 5.
 
-* Palautus 5: lauantaina 8.6 klo 23.59
+* Palautus 5: perjantaina 8.6 klo 23.59
    * Ensimmäinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
    * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
    * Viikkoraportti numero 5
@@ -49,7 +49,7 @@
 
 # Viikko 6:
 
-* Palautus 6: lauantaina 15.5. klo 23.59
+* Palautus 6: perjantaina 15.5. klo 23.59
    * Toinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
    * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutus- ja testausdokumentaatiota kirjoitettu.
    * Viikkoraportti numero 6
